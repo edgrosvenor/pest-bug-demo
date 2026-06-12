@@ -1,0 +1,16 @@
+{
+    "name": "acme/pest-classloader-repro",
+    "require-dev": {
+        "pestphp/pest": "^4.7"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
